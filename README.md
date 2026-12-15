@@ -1,8 +1,4 @@
-<h1>
-  <p align="center">
-    Reality Development Kit
-  </p>
-</h1>
+<h1 align="center">Reality Development Kit</h1>
 
 <p align="center">
   <strong>A modern open-source SDK for Nintendo 64 development.</strong>
